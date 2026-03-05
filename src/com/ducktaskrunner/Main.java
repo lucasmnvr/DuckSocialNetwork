@@ -9,7 +9,7 @@ public class  Main
 {
     public static void main(String[] args)
     {
-        try(Connection conn= DriverManager.getConnection("jdbc:postgresql://localhost:5432/DuckSocialNetwork","postgres","pesteverde05"))
+        try(Connection conn= DriverManager.getConnection("jdbc:postgresql://localhost:5432/DuckSocialNetwork","postgres","password"))
         {
             System.out.println("Connected to database");
             UI ui=new UI(conn);
