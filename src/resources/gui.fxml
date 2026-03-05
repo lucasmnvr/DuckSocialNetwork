@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ducktaskrunner.UserInterface.GuiController">
+    <children>
+        <TableView fx:id="tableDuck" layoutX="154.0" layoutY="106.0" prefHeight="160.0" prefWidth="600.0">
+            <columns>
+                <TableColumn fx:id="columnUsername" prefWidth="100.0" text="Username" />
+                <TableColumn fx:id="columnEmail" prefWidth="100.0" text="Email" />
+                <TableColumn fx:id="columnTip" prefWidth="100.0" text="Tip" />
+                <TableColumn fx:id="columnViteza" prefWidth="100.0" text="Viteza" />
+                <TableColumn fx:id="columnRezistenta" prefWidth="100.0" text="Rezistenta" />
+                <TableColumn fx:id="columnIdCard" prefWidth="100.0" text="Id Card" />
+            </columns>
+        </TableView>
+        <ComboBox fx:id="comboBox" layoutX="154.0" layoutY="57.0" prefWidth="150.0" />
+        <Button fx:id="btnAddUser" layoutX="154.0" layoutY="285.0" mnemonicParsing="false" prefWidth="130.0" text="Adauga Utilizator" />
+        <Button fx:id="btnDelUser" layoutX="154.0" layoutY="334.0" mnemonicParsing="false" prefWidth="130.0" text="Sterge Utilizator" />
+        <Button fx:id="btnAddFriend" layoutX="304.0" layoutY="285.0" mnemonicParsing="false" prefWidth="130.0" text="Adauga Prietenie" />
+        <Button fx:id="btnDelFriend" layoutX="304.0" layoutY="334.0" mnemonicParsing="false" prefWidth="130.0" text="Sterge Prietenie" />
+        <Button fx:id="btnStats" layoutX="454.0" layoutY="285.0" mnemonicParsing="false" prefWidth="130.0" text="Statistici Comunitati" />
+        <Button fx:id="btnBack" layoutX="630.0" layoutY="57.0" mnemonicParsing="false" prefWidth="50.0" text="Back" />
+        <Button fx:id="btnNext" layoutX="703.0" layoutY="57.0" mnemonicParsing="false" prefWidth="50.0" text="Next" />
+        <Button fx:id="btnLogin" layoutX="454.0" layoutY="334.0" mnemonicParsing="false" prefWidth="130.0" text="Login" />
+    </children>
+</AnchorPane>
