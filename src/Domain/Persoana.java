@@ -39,6 +39,6 @@ public class Persoana extends User
     @Override
     public String toString()
     {
-        return "Persoana [username=" + this.getUsername() + ", email=" + this.getEmail() + ", password=" + this.getPassword() + ", nume=" + nume + ", prenume=" + prenume + ", dataNasterii=" + dataNasterii + ", ocupatie=" + ocupatie + ", nivelEmpatie=" + nivelEmpatie + "]";
+        return "Persoana [username=" + this.getUsername() + ", email=" + this.getEmail() + ", nume=" + nume + ", prenume=" + prenume + ", dataNasterii=" + dataNasterii + ", ocupatie=" + ocupatie + ", nivelEmpatie=" + nivelEmpatie + "]";
     }
 }
